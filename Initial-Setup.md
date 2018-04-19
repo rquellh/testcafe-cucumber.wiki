@@ -7,6 +7,4 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 
 ## Download the Repo
 
-![download](https://postimg.cc/image/xmyhcrb7d/)
-
-[![dowload.gif](https://s20.postimg.cc/ie8jyzhj1/dowload.gif)](https://postimg.cc/image/xmyhcrb7d/)
+![dowload](https://image.ibb.co/jfULp7/dowload.gif)
