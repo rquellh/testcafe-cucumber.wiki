@@ -4,3 +4,7 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 * Install [NodeJS](https://nodejs.org/) _(I usually install the latest LTS version.)_
 
 * Install [Visual Studio Code](https://code.visualstudio.com/). _(You can use your favorite IDE, but I included some nice VSCode integrations in this repo.)_
+
+## Download the Repo
+
+[![dowload.gif](https://s20.postimg.cc/ie8jyzhj1/dowload.gif)](https://postimg.cc/image/xmyhcrb7d/)
