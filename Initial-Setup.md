@@ -2,6 +2,6 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 
 ## Install NodeJS and VSCode
 * Install [NodeJS](https://nodejs.org/)
-* * I usually install the latest LTS version
+  * I usually install the latest LTS version
 * Install [Visual Studio Code](https://code.visualstudio.com/)
-* * You can use your favorite IDE, but I included some nice VSCode integrations in this repo
+  * You can use your favorite IDE, but I included some nice VSCode integrations in this repo
