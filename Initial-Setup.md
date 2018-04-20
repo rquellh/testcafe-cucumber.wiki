@@ -8,3 +8,8 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 ## Download the Repo
 
 ![dowload](https://image.ibb.co/jfULp7/dowload.gif)
+
+1. Navigate to the home screen of the [testcafe-cucumber repo](https://github.com/rquellh/testcafe-cucumber).
+2. Click the "Clone or download" button 
+3. Click "Download ZIP"
+4. When the 
