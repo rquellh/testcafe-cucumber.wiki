@@ -12,4 +12,10 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 1. Navigate to the home screen of the [testcafe-cucumber repo](https://github.com/rquellh/testcafe-cucumber).
 2. Click the "Clone or download" button 
 3. Click "Download ZIP"
-4. When the 
+4. When the download completes unzip the file
+5. The unziped file contains all the contents of this repo
+
+## Verify that NodeJS installed correctly
+1. Open Visual Studio Code
+2a. Open the terminal by using the shortcut Ctrl + ~
+2b. Or you can open the terminal by going to View -> Integrated Terminal
