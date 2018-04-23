@@ -37,4 +37,17 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 5. You should now see the explorer tree on the left side 
 
 ![open_folder](https://image.ibb.co/cA0LTc/open_folder.gif)
+
+## Install a CucumberJS syntax helper
+
+1. With VSCode open
+2. Click on the "Extensions" icon on the left side of the screen
+3. Search for the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) extension by Alexander Krechik
+4. Click the "Install" button
+5. When the installation is complete, click the "Reload" button
+6. When the reload is complete, navigate to a .feature file, and you should notice the file has syntax highlighting (color).
+
+![extension](https://image.ibb.co/gAZEoc/download_extension.gif)
+
+
  
