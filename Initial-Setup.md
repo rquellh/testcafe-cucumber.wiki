@@ -38,6 +38,11 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 
 ![open_folder](https://image.ibb.co/cA0LTc/open_folder.gif)
 
+## Install the repo dependencies
+
+1. With VSCode open and the repo open
+2. Open the 
+
 ## Install a CucumberJS syntax helper
 
 1. With VSCode open
