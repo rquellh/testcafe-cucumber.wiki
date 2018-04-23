@@ -5,6 +5,19 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 
 * Install [Visual Studio Code](https://code.visualstudio.com/). _(You can use your favorite IDE, but I included some nice VSCode integrations in this repo.)_
 
+## Verify that NodeJS installed correctly
+1. Open Visual Studio Code
+2. Open the terminal by using the shortcut Ctrl + ~ or you can open the terminal by going to View -> Integrated Terminal
+
+![terminal](https://image.ibb.co/eRBc8c/terminal.gif)
+
+3. In the terminal type `node -v`
+4. Press Enter
+5. If you see the version of NodeJS you installed then NodeJS has installed correctly
+6. If you encounter an error please install [NodeJS](https://nodejs.org/) again
+
+![node_version](https://image.ibb.co/fnJDgx/node_version.gif)
+
 ## Download the Repo
 
 ![dowload](https://image.ibb.co/jfULp7/dowload.gif)
@@ -15,7 +28,5 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 4. When the download completes unzip the file
 5. The unziped file contains all the contents of this repo
 
-## Verify that NodeJS installed correctly
-1. Open Visual Studio Code
-2a. Open the terminal by using the shortcut Ctrl + ~
-2b. Or you can open the terminal by going to View -> Integrated Terminal
+
+ 
