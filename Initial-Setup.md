@@ -1,12 +1,12 @@
 Thanks for checking out my repo. I hope this allows testers/developers to create automated web testing using the fantastic BDD tool [Cucumber](https://github.com/cucumber/cucumber-js) and the webdriverless end to end tool [TestCafe](https://github.com/DevExpress/testcafe). The following wiki pages will help you getting up and running with this repo. Enjoy!
 
-## Install NodeJS and VSCode
+## Install NodeJS and Visual Studio Code
 * Install [NodeJS](https://nodejs.org/) _(I usually install the latest LTS version.)_
 
 * Install [Visual Studio Code](https://code.visualstudio.com/). _(You can use your favorite IDE, but I included some nice VSCode integrations in this repo.)_
 
 ## Verify that NodeJS installed correctly
-1. Open Visual Studio Code
+1. Open Visual Studio Code (VSCode). 
 2. Open the terminal by using the shortcut Ctrl + ~ or you can open the terminal by going to View -> Integrated Terminal
 
 ![terminal](https://image.ibb.co/eRBc8c/terminal.gif)
@@ -28,5 +28,13 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 4. When the download completes unzip the file
 5. The unziped file contains all the contents of this repo
 
+## Open the repo in VSCode
 
+1. Open VSCode 
+2. Click File -> Open Folder
+3. Navigate to the location where you saved the repo
+4. Click the "Select Folder" button
+5. You should now see the explorer tree on the left side 
+
+![open_folder](https://image.ibb.co/cA0LTc/open_folder.gif)
  
