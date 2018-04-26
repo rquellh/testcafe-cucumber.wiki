@@ -44,7 +44,7 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 10. Press Enter
 11. You should see the installation of packages and `node_modules` folder in the project tree
 
-[npm_install](https://image.ibb.co/hjeWrx/npm_install.gif)
+![npm_intsall](https://image.ibb.co/hjeWrx/npm_install.gif)
 
 ## Install a CucumberJS syntax helper
 
