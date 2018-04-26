@@ -18,8 +18,9 @@ If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe
 
 ![new_project](https://image.ibb.co/cM5PTc/new_project.gif)
 
-
-
+## Install TestCafe in the new project (locally)
+1. Open the terminal by using the shortcut Ctrl + ~ or you can open the terminal by going to View -> Integrated Terminal
+2. In the terminal 
 
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
