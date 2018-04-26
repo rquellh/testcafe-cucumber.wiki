@@ -8,4 +8,10 @@ I'll be using [Visual Studio Code](https://code.visualstudio.com/) (VSCode) as m
 ## Creating your first test
 If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe-cucumber/wiki/Initial-Setup) then close that project for now. We'll get back to the project in later lessons.
 
-Create a new project in your 
+Create a new project in VSCode
+1. Clicking on the Explorer icon
+2. Click the "Open Folder" button
+3. Navigate to the directory where you want your new project 
+4. Right click and create a new folder called "testcafe-tutorial"
+5. Click "Select Folder"
+6. Create a new file and call it "multiform-test.js"
