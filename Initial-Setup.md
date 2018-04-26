@@ -28,7 +28,7 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 4. When the download completes unzip the file
 5. The unziped file contains all the contents of this repo
 
-## Open the repo in VSCode
+## Open/install the repo in VSCode
 
 1. Open VSCode 
 2. Click File -> Open Folder
@@ -38,10 +38,13 @@ Thanks for checking out my repo. I hope this allows testers/developers to create
 
 ![open_folder](https://image.ibb.co/cA0LTc/open_folder.gif)
 
-## Install the repo dependencies
+6. With VSCode open and the repo open
+7. Open the terminal by using the shortcut Ctrl + ~ or you can open the terminal by going to View -> Integrated Terminal
+9. In the terminal type `npm install`
+10. Press Enter
+11. You should see the installation of packages and `node_modules` folder in the project tree
 
-1. With VSCode open and the repo open
-2. Open the 
+[npm_install](https://image.ibb.co/hjeWrx/npm_install.gif)
 
 ## Install a CucumberJS syntax helper
 
