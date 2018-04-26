@@ -17,3 +17,5 @@ Create a new project in VSCode
 6. Create a new file and call it "multiform-test.js"
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
+
+http://www.globalsqa.com/samplepagetest/
