@@ -37,7 +37,10 @@ If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe
 
 ## Creating your first test
 1. In the simple-test.js file do the following steps.
-2. Lets first import the selector module that we'll be using later by typing `const {Selector} = require('testcafe')`
+2. Lets first import the selector module that we'll be using later by typing 
+```js
+const {Selector} = require('testcafe')
+```
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
 
