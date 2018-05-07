@@ -41,7 +41,7 @@ If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe
 ```js
 const {Selector} = require('testcafe')
 ```
-3. In TestCafe, tests are organized into fixtures, so a fixture needs to be called before the first test. Add the following line.
+3. In TestCafe, tests are organized into fixtures, so a fixture needs to be called before the first test. Add the following line. Note the punctuation marks around the fixture name are backticks (`) and not apostrophes ('). 
 ```js
 fixture `First Test`
 ``` 
@@ -58,6 +58,18 @@ test('First test - Visit Website', async t => {
 ```js
 test('First test - Visit Website', async t => {
     await t.navigateTo(http://www.globalsqa.com/samplepagetest/)
+});
+```
+
+If you followed the last steps correctly the entire file should look like this
+
+```js
+const {Selector} = require('testcafe')
+
+fixture `First Test`
+
+test('First test - Visit Website', async t => {
+    await t.navigateTo('http://www.globalsqa.com/samplepagetest/')
 });
 ```
 
