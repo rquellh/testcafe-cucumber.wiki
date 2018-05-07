@@ -32,9 +32,12 @@ If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe
   }
 }
 ```
-1. Open the terminal by using the shortcut (Ctrl + ~) or you can open the terminal by going to View -> Integrated Terminal
-2. In the terminal, type `npm install testcafe` and click Enter. This will install a local version of TestCafe.
+3. Open the terminal by using the shortcut (Ctrl + ~) or you can open the terminal by going to View -> Integrated Terminal
+4. In the terminal, type `npm install` and click Enter. This will install a local version of TestCafe and create a package-lock.json file and a node_modules folder will all of the TestCafe dependencies. 
 
+##Creating your first test
+1. In the simple-test.js file do the following steps.
+2. Lets first import the selector module that we'll be using later by typing `
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
 
