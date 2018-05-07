@@ -45,6 +45,13 @@ const {Selector} = require('testcafe')
 ```js
 fixture "First Test"
 ``` 
+4. Next we need to create the test function where are the steps of our test will be executed. Add the following line.
+
+```js
+test('Test Name', async t => {
+    // Test steps
+});
+```
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
 
