@@ -43,13 +43,21 @@ const {Selector} = require('testcafe')
 ```
 3. In TestCafe, tests are organized into fixtures, so a fixture needs to be called before the first test. Add the following line.
 ```js
-fixture "First Test"
+fixture `First Test`
 ``` 
 4. Next we need to create the test function where are the steps of our test will be executed. Add the following line.
 
 ```js
-test('Test Name', async t => {
+test('First test - Visit Website', async t => {
     // Test steps
+});
+```
+
+5. Lets add a step to our test. This step will navigate to the page we'll use for upcoming exercises. Amend the test function to the following. 
+
+```js
+test('First test - Visit Website', async t => {
+    await t.navigateTo(http://www.globalsqa.com/samplepagetest/)
 });
 ```
 
