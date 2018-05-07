@@ -19,8 +19,21 @@ If you started with the [Initial Setup wiki](https://github.com/rquellh/testcafe
 ![new_project](https://image.ibb.co/cM5PTc/new_project.gif)
 
 ## Install TestCafe in the new project (locally)
-1. Open the terminal by using the shortcut Ctrl + ~ or you can open the terminal by going to View -> Integrated Terminal
-2. In the terminal 
+1. Create a new file called package.json. This will contain information about your project that npm can use.
+2. Add the following information into the JSON file. You might want to change the author and TestCafe version to the latest.
+```json
+{
+  "name": "testcafe-tutorial",
+  "version": "1.0.0",
+  "description": "Tutorial of TestCafe",
+  "author": "Ryan Quellhorst",
+  "dependencies": {
+    "testcafe": "^0.19.2"
+  }
+}
+```
+1. Open the terminal by using the shortcut (Ctrl + ~) or you can open the terminal by going to View -> Integrated Terminal
+2. In the terminal, type `npm install testcafe` and click Enter. This will install a local version of TestCafe.
 
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
