@@ -73,6 +73,15 @@ test('First test - Visit Website', async t => {
 });
 ```
 
+## Running your first test
+1. Open the terminal if not already open.
+2. Type `testcafe chrome simple-test.js`
+3. Press Enter
+4. You should see the chrome browser pop up and navigate to the site
+5. You can change the browser that TestCafe uses; [click here](http://devexpress.github.io/testcafe/documentation/using-testcafe/common-concepts/browsers/browser-support.html#locally-installed-browsers) for more information.
+
+![first-test-run](https://image.ibb.co/bDTNjS/first_test_run.gif)
+
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
 
 http://www.globalsqa.com/samplepagetest/
