@@ -62,6 +62,25 @@ const experienceOption = experienceSelect.find('option')
 ```
 
 ## Finishing up
+There is one last required part of the form that we did not complete. Use what you've learned in the last few exercises to create a selector for the comment box. The next section will give you the answer but try to refrain from looking at it. 
 
+## Contents of the test file
+If you've been following along, the simple-test.js file should now look like this. Your comment selector might look different based on what method you used to make the selection.
 
+```js
+const { Selector } = require('testcafe');
 
+fixture`First Test`
+
+test('First test - Visit Website', async t => {
+    const nameField = Selector('#g2599-name');
+    const emailField = Selector('[name="g2599-email"]');
+    const submitButton = Selector('input.pushbutton-wide');
+    const experienceSelect = Selector('#g2599-experienceinyears');
+    const experienceOption = experienceSelect.find('option');
+    const commentBox = Selector('#contact-form-comment-g2599-comment');
+
+    await t
+        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+});
+```
