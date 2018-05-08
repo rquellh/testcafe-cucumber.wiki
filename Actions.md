@@ -1,0 +1,20 @@
+Actions commands are how to get TestCafe to interact with the website. We are only going to cover a few commands in this excercise, but [there are plenty that TestCafe can perform](http://devexpress.github.io/testcafe/documentation/test-api/actions/). 
+
+## Adding actions to the test function
+Before we get to adding action to our test function, let's take some time to talk about the test design pattern. In our previous example we used the following code.
+```js
+test('First test - Visit Website', async function(t){
+    await t.navigateTo('http://www.globalsqa.com/samplepagetest/')
+});
+```
+Let's dissect this code to better understand what's happening. 
+
+* As we mentioned before the opening `test` creates a TestCafe test function.
+* The first parameter inside of test function is the test name. In this case it's "First test - Visit Website".
+* The second parameter inside of the test function is a function that contains the test code. This function contains the test controller `t` used to access the API. 
+* `async/await` are used to create an asynchronous function where operation cannot happen synchronously (all at once)
+* `t.navigateTo('http://www.globalsqa.com/samplepagetest/')` the test controller `t` is making an API call `navigateTo` in order to send the browser to to the desired page `http://www.globalsqa.com/samplepagetest/`
+
+
+## Entering Text
+We have three fields that we need to enter text into. We use `t.typeText(selector, text)` to enter text into the different textboxes. 
