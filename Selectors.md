@@ -31,5 +31,32 @@ Let's try an example of this.
 const emailField = Selector('[name="g2599-email"]')
 ```
 
+## More selectors 
+You can also create selectors that finds the element based on all of the classnames and the HTML tag.
+
+```js 
+Selector('htmltag.classname1.classname2.classname3')
+```
+Let's try this pattern using our example
+1. Navigate to the example page again and "Inspect" the "Submit" button
+2. In the DOM, Right click on the line that the button is on and hover over "Copy" then click on "Copy selector"
+3. Paste into a text editor and your should see `#contact-form-2599 > form > p.contact-submit > input.pushbutton-wide`
+
+
+## Selectors for DropDowns
+DropDrowns are tricky, the most frequent use case is to click the dropdown and make a selection. Let's create the selectors for the dropdown.
+
+1. Navigate to the example page again and "Inspect" the "Experience (In Years)" dropdown
+2. Create a selector for the dropdown itself 
+```js
+const experienceSelect = Selector('#g2599-experienceinyears')
+```
+3. Now let's create a selector for the different options using the previous selector. In the devtools you can expand the `<select>` line to see the options.
+```js
+const experienceOption = experienceSelect.find('option')
+```
+
+## Finishing up
+
 
 
