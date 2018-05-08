@@ -48,7 +48,7 @@ fixture `First Test`
 4. Next we need to create the test function where are the steps of our test will be executed. Add the following line.
 
 ```js
-test('First test - Visit Website', async t => {
+test('First test - Visit Website', async function(t){
     // Test steps
 });
 ```
@@ -56,7 +56,7 @@ test('First test - Visit Website', async t => {
 5. Lets add a step to our test. This step will navigate to the page we'll use for upcoming exercises. Amend the test function to the following. 
 
 ```js
-test('First test - Visit Website', async t => {
+test('First test - Visit Website', async function(t){
     await t.navigateTo(http://www.globalsqa.com/samplepagetest/)
 });
 ```
@@ -68,7 +68,7 @@ const {Selector} = require('testcafe')
 
 fixture `First Test`
 
-test('First test - Visit Website', async t => {
+test('First test - Visit Website', async function(t){
     await t.navigateTo('http://www.globalsqa.com/samplepagetest/')
 });
 ```
