@@ -72,7 +72,7 @@ const { Selector } = require('testcafe');
 
 fixture`First Test`
 
-test('First test - Visit Website', async t => {
+test('First test - Visit Website', async function(t){
     const nameField = Selector('#g2599-name');
     const emailField = Selector('[name="g2599-email"]');
     const submitButton = Selector('input.pushbutton-wide');
