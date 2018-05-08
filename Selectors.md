@@ -80,7 +80,6 @@ test('First test - Visit Website', async t => {
     const experienceOption = experienceSelect.find('option');
     const commentBox = Selector('#contact-form-comment-g2599-comment');
 
-    await t
-        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+    await t.navigateTo('http://www.globalsqa.com/samplepagetest/')
 });
 ```
