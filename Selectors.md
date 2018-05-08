@@ -24,7 +24,12 @@ Selector('[selector="selectorName"]')
 ```
 
 Let's try an example of this.
+1. Navigate to our example page again and "Inspect" the email textbox
+2. We can see that the name attribute is unique so let's create a selector for that. Add the following line under previous selector.
 
+```js 
+const emailField = Selector('[name="g2599-email"]')
+```
 
 
 
