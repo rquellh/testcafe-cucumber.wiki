@@ -41,6 +41,11 @@ Let's try this pattern using our example
 1. Navigate to the example page again and "Inspect" the "Submit" button
 2. In the DOM, Right click on the line that the button is on and hover over "Copy" then click on "Copy selector"
 3. Paste into a text editor and your should see `#contact-form-2599 > form > p.contact-submit > input.pushbutton-wide`
+4. We just need the last part of the selector after the last `>`
+5. In the simple-test.js file, add the following selector to the test function
+```js
+const submitButton = Selector('input.pushbutton-wide')
+```
 
 
 ## Selectors for DropDowns
