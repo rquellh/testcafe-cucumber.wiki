@@ -6,8 +6,25 @@ In order to perform an action (click, hover, type, etc.) on a element on a websi
 ![devtools](https://image.ibb.co/eSvezS/inspect_devtools.gif)
 
 3. From here we can see that the name field can be identified using the id "g2599-name"
-4. Lets create a selector in the automation code by adding the following line
+4. Lets create a selector in the automation code by adding the following line to the test function
 ```js
 const nameField = Selector('#g2599-name');
 ```
+## Using other Selectors
+In the previous situation an id was the CSS selector so a hash/number sign (#) was used before the id name. If a class was chosen a period (.) would be used before the class name. 
+
+```js
+const selectorForId = Selector('#idname');
+const selectorForClass = Selector('.classname');
+```
+You can use other selectors using the following syntax 
+
+```js
+Selector('[selector="selectorName"]')
+```
+
+Let's try an example of this.
+
+
+
 
