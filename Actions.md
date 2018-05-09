@@ -44,3 +44,5 @@ The final solution should look like this
         .typeText(commentBox, 'This is a comment')
 ```
 3. Run the test using `testcafe chrome simple-test.js` in the command line.
+
+## Making a Selection from the Dropdown
