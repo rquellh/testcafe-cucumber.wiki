@@ -22,3 +22,5 @@ All other values are inherently truthy including:
 - `[]` (an empty array)
 - `{}` (an empty object)
 - `function(){}` (an “empty” function)
+
+It's important to have an understanding of what's truthy and falsy. A good resource is for this is https://www.sitepoint.com/javascript-truthy-falsy/.
