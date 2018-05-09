@@ -7,3 +7,13 @@ TestCafe handles assertions differently than many other assertion libraries. Som
 
 ## Truthy and Falsy 
 Another important concept to understand is truthy and falsy. Truthy values are values that have a `true` outcome when there is a Boolean evaluation, and the inverse is true for falsy values. 
+
+There are some values that are inherently falsy:
+`
+false
+0 (zero)
+'' or "" (empty string)
+null
+undefined
+NaN (e.g. the result of 1/0)
+`
