@@ -33,3 +33,14 @@ Written more simply is this
         .navigateTo('http://www.globalsqa.com/samplepagetest/')
         .typeText(nameField, 'John Doe')
 ```
+2. Add the `.typeText` method for the name, email, and comment box. The first parameter for the `.typetext` method is the selector and the second parameter is what you want TestCafe to type.
+
+The final solution should look like this
+```js
+    await t
+        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+        .typeText(nameField, 'John Doe')
+        .typeText(emailField, 'johndoe@gmail.com')
+        .typeText(commentBox, 'This is a comment')
+```
+3. Run the test using `testcafe chrome simple-test.js` in the command line.
