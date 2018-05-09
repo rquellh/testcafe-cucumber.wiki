@@ -1,4 +1,4 @@
-Actions commands are how to get TestCafe to interact with the website. We are only going to cover a few commands in this excercise, but [there are plenty that TestCafe can perform](http://devexpress.github.io/testcafe/documentation/test-api/actions/). 
+Actions commands are how to get TestCafe to interact with the website. We are only going to cover a few commands in this exercise, but [there are plenty that TestCafe can perform](http://devexpress.github.io/testcafe/documentation/test-api/actions/). 
 
 ## Adding actions to the test function
 Before we get to adding action to our test function, let's take some time to talk about the test design pattern. In our previous example we used the following code.
