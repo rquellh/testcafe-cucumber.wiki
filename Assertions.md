@@ -1,0 +1,9 @@
+Assertions are a way to assess if the web page is in an expected state. We are only going to cover a few assertion commands in this exercise, but [there are plenty that TestCafe can perform](https://devexpress.github.io/testcafe/documentation/test-api/assertions/).
+
+## Smart Assertions
+TestCafe handles assertions differently than many other assertion libraries. Some libraries immediately fail the assertion if the assertion is initially false. On the other hand, TestCafe retries the assertion until the assertion completes successfully or the step times out. This cuts down on the amount of failures that occur due to timing errors. 
+
+![smart assertions](https://devexpress.github.io/testcafe/images/assertions/query-mechanism.png)
+
+## Truthy and Falsy 
+Another important concept to understand is truthy and falsy. Truthy values are values that have a `true` outcome when there is a Boolean evaluation, and the inverse is true for falsy values. 
