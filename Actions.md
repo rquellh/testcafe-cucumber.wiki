@@ -61,3 +61,35 @@ Making a selection from a dropdown is a two step process of clicking the dropdow
 ```
 3. Save and run the test using `testcafe chrome simple-test.js` in the command line.
 4. The test should pass successfully.
+
+## Finishing up
+Our last step is to click the submit button to submit the form. I'm going to let you try and solve this step on your own.
+Run the test when you are done to check your progress. The test should load the submission success page before closing.
+
+The next section shows the final solution if you are having trouble.
+
+## Contents of simple-test.js
+If you've been following along, the simple-test.js file should now look like this. Your comment selector might look different based on what method you used to make the selection.
+
+```js
+const { Selector } = require('testcafe');
+
+fixture`First Test`
+
+test('First test - Visit Website', async function (t) {
+    const nameField = Selector('#g2599-name');
+    const emailField = Selector('[name="g2599-email"]');
+    const submitButton = Selector('input.pushbutton-wide');
+    const experienceSelect = Selector('#g2599-experienceinyears');
+    const experienceOption = experienceSelect.find('option');
+    const commentBox = Selector('#contact-form-comment-g2599-comment');
+
+    await t
+        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+        .typeText(nameField, 'John Doe')
+        .typeText(emailField, 'johndoe@gmail.com')
+        .typeText(commentBox, 'This is a comment')
+        .click(experienceSelect)
+        .click(experienceOption.withText('5-7'))
+});
+```
