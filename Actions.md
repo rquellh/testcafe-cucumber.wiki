@@ -43,8 +43,21 @@ The final solution should look like this
         .typeText(emailField, 'johndoe@gmail.com')
         .typeText(commentBox, 'This is a comment')
 ```
-3. Run the test using `testcafe chrome simple-test.js` in the command line.
+3. Save and run the test using `testcafe chrome simple-test.js` in the command line.
+4. The test should pass successfully.
+
+![input_text](https://image.ibb.co/jAnfad/input_Text.gif)
 
 ## Making a Selection from the Dropdown
 Making a selection from a dropdown is a two step process of clicking the dropdown then making a selection. Let's work through an example.
 
+1. Click the dropdown. This can be accomplished simply by `t.click(selector)`. Add the following line to the end of the action chain.
+```js
+.click(experienceSelect)
+```
+2. Make the selection. This can be accomplished by doing a finding the specified text on the option selector and clicking `t.click(optionSelector.find('optionFromList'))`. Add the following line to the end of the action chain.
+```js
+.click(experienceOption.withText('5-7'))
+```
+3. Save and run the test using `testcafe chrome simple-test.js` in the command line.
+4. The test should pass successfully.
