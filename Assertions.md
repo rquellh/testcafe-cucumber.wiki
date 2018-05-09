@@ -24,3 +24,9 @@ All other values are inherently truthy including:
 - `function(){}` (an “empty” function)
 
 It's important to have an understanding of what's truthy and falsy. A good resource is for this is https://www.sitepoint.com/javascript-truthy-falsy/.
+
+## Creating Assertions
+![sample page](https://image.ibb.co/dutQQd/2018_05_09_15_39_20_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
+
+In the 
+
