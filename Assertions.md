@@ -10,10 +10,10 @@ Another important concept to understand is truthy and falsy. Truthy values are v
 
 There are some values that are inherently falsy:
 `
-false
-0 (zero)
-'' or "" (empty string)
-null
-undefined
-NaN (e.g. the result of 1/0)
+- false
+- 0 (zero)
+- '' or "" (empty string)
+- null
+- undefined
+- NaN (e.g. the result of 1/0)
 `
