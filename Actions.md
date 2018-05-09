@@ -19,7 +19,7 @@ Let's dissect this code to better understand what's happening.
 ## Entering Text
 We have three fields that we need to enter text into. We use `t.typeText(selector, text)` to enter text into the different textboxes. Let's do this, complete the following steps.
 
-1. Put everything after the `await t` on a new line. We are going to "chain" the actions and only call the testController once. 
+1. Put everything after the `await t` on a new line. We are going to "chain" the actions and only write the testController once. 
 
 Quite simply, this
 ```js
