@@ -64,7 +64,7 @@ const experienceOption = experienceSelect.find('option')
 ## Finishing up
 There is one last required part of the form that we did not complete. Use what you've learned in the last few exercises to create a selector for the comment box. The next section will give you the answer but try to refrain from looking at it. 
 
-## Contents of the test file
+## Contents of simple-test.js
 If you've been following along, the simple-test.js file should now look like this. Your comment selector might look different based on what method you used to make the selection.
 
 ```js
