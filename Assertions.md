@@ -15,3 +15,10 @@ There are some values that are inherently falsy:
 - `null`
 - `undefined`
 - `NaN` (e.g. the result of 1/0)
+
+All other values are inherently truthy including:
+- `'0'` (a string containing a single zero)
+- `'false'` (a string containing the text “false”)
+- `[]` (an empty array)
+- `{}` (an empty object)
+- `function(){}` (an “empty” function)
