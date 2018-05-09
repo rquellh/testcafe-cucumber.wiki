@@ -46,3 +46,5 @@ The final solution should look like this
 3. Run the test using `testcafe chrome simple-test.js` in the command line.
 
 ## Making a Selection from the Dropdown
+Making a selection from a dropdown is a two step process of clicking the dropdown then making a selection. Let's work through an example.
+
