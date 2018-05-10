@@ -53,4 +53,4 @@ Run the test and see the result. Did the test pass? You might not have been expe
 
 1. We are going to target the name field. When looking at the code you'll see under the selector are 7 paragraphs shown by the HTML tag `<p>`. If you expand the first `<p>` you'll see the "Name" line.
 
-[<p>](https://image.ibb.co/dQbqbJ/2018_05_10_13_22_35_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
+[p](https://image.ibb.co/dQbqbJ/2018_05_10_13_22_35_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
