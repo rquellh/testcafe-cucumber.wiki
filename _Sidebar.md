@@ -3,4 +3,4 @@
   * [Creating your first test](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-your-first-test)
   * [Selectors](https://github.com/rquellh/testcafe-cucumber/wiki/Selectors)
   * [Actions](https://github.com/rquellh/testcafe-cucumber/wiki/Actions)
-  * [Assertion](https://github.com/rquellh/testcafe-cucumber/wiki/Assertions)
+  * [Assertions](https://github.com/rquellh/testcafe-cucumber/wiki/Assertions)
