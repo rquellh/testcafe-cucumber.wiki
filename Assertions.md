@@ -39,3 +39,6 @@ const contactFormSubmit = Selector('.contact-form-submission')
 ```js
 .expect(contactFormSubmit.innerText).contains('John Doe')
 ```
+
+## Being more clear
+Our last example works, but depending on the requirement might not be what we really want. Change the text in the comment box to be `'This is a comment from John Doe'` and change your text in the name field to `'Jane Doe'`.
