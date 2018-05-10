@@ -30,7 +30,12 @@ It's important to have an understanding of what's truthy and falsy. A good resou
 
 On the confirmation page that loads after the form is filled out and the submit button is clicked, you might notice that the information you filled out on the previous page shows up on this screen. The following steps will check whether that information shows up on this screen. 
 
-1. Lets check to make sure the name is showing up in the submission form. We'll need to create a selector for the contact form. If you "inspect" the code you'll see the form is contained in `class="contact-form-submission`. Add the following selector to the list of selectors in your code.
+1. Let's check to make sure the name is showing up in the submission form. We'll need to create a selector for the contact form. If you "inspect" the code you'll see the form is contained in `class="contact-form-submission`. Add the following selector to the list of selectors in your code.
 ```js
 const contactFormSubmit = Selector('.contact-form-submission')
+```
+
+2. Now we can use that selector to check whether the text inside of the selector contains the value that's expected. Add `.innerText` to the selector in order to figure out the text inside of the selector. Use `.expect` to let TestCafe know that an assertion is being made. Use `.contains` to make the comparison. 
+```js
+.expect(contactFormSubmit.innerText).contains('John Doe')
 ```
