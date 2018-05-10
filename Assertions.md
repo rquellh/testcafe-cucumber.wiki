@@ -43,10 +43,14 @@ const contactFormSubmit = Selector('.contact-form-submission')
 ## Being more clear
 Our last example works, but depending on the requirement might not be what we really want. Change the text in the comment box to be `'This is a comment from John Doe'` 
 ```js
-.typeText(nameField, 'Jane Doe')
+.typeText(commentBox, 'This is a comment John Doe')
 ```
 Now,  change your text in the name field to `'Jane Doe'`. 
 ```js
-.typeText(commentBox, 'This is a comment John Doe')
+.typeText(nameField, 'Jane Doe')
 ```
-Run the test and see the result. Did the test pass? You might not have been expecting that, but it's because you are looking at the entire form for the na
+Run the test and see the result. Did the test pass? You might not have been expecting that, but it's because you are looking at the entire form for the name `John Doe`. Since you added `John Doe` to the comment the test passes. The following steps will make the assertion more clear. 
+
+1. We are going to target the name field. When looking at the code you'll see under the selector are 7 paragraphs shown by the HTML tag `<p>`. If you expand the first `<p>` you'll see the "Name" line.
+
+[<p>](https://image.ibb.co/dQbqbJ/2018_05_10_13_22_35_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
