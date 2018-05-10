@@ -92,4 +92,43 @@ So the last example works, but only because name is in the first position of the
 
 ![assertionerror](https://image.ibb.co/bEVB0d/2018_05_10_14_26_19_simple_test_js_testcafe_tutorial_Visual_Studio_Code.png)
 
+## Finishing up
+Two things that I want you to try on your own (don't worry the solution will be below).
 
+1. Clean up the name assertion to include the `.nth`
+2. Make an assertion on the text "Message Sent" shown below.
+3. Get the test to a passed state.
+
+![message_sent](https://image.ibb.co/jbuzmJ/2018_05_10_14_32_52_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
+
+## Contents of simple-test.js
+If you've been following along, the simple-test.js file should now look like this. Your comment selector might look different based on what method you used to make the selection.
+
+```js
+const { Selector } = require('testcafe');
+
+fixture`First Test`
+
+test('First test - Visit Website', async function (t) {
+    const nameField = Selector('#g2599-name');
+    const emailField = Selector('[name="g2599-email"]');
+    const submitButton = Selector('input.pushbutton-wide');
+    const experienceSelect = Selector('#g2599-experienceinyears');
+    const experienceOption = experienceSelect.find('option');
+    const commentBox = Selector('#contact-form-comment-g2599-comment');
+    const contactFormSubmit = Selector('.contact-form-submission')
+    const sentConfirmation = Selector('#contact-form-2599').child('h3')
+
+    await t
+        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+        .typeText(nameField, 'John Doe')
+        .typeText(emailField, 'johndoe@gmail.com')
+        .typeText(commentBox, 'This is a comment John Doe')
+        .click(experienceSelect)
+        .click(experienceOption.withText('5-7'))
+        .click(submitButton)
+        .expect(contactFormSubmit.child('p').innerText).contains('John Doe')
+        .expect(contactFormSubmit.child('p').nth(1).innerText).contains('johndoe@gmail.com')
+        .expect(sentConfirmation.innerText).contains('Message Sent')
+});
+```
