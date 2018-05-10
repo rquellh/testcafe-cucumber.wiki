@@ -90,3 +90,6 @@ So the last example works, but only because name is in the first position of the
 
 4. Now run the test. Did you get an error? You should have gotten an assertion error. 
 
+![assertionerror](https://image.ibb.co/bEVB0d/2018_05_10_14_26_19_simple_test_js_testcafe_tutorial_Visual_Studio_Code.png)
+
+
