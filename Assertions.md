@@ -41,4 +41,12 @@ const contactFormSubmit = Selector('.contact-form-submission')
 ```
 
 ## Being more clear
-Our last example works, but depending on the requirement might not be what we really want. Change the text in the comment box to be `'This is a comment from John Doe'` and change your text in the name field to `'Jane Doe'`.
+Our last example works, but depending on the requirement might not be what we really want. Change the text in the comment box to be `'This is a comment from John Doe'` 
+```js
+.typeText(nameField, 'Jane Doe')
+```
+Now,  change your text in the name field to `'Jane Doe'`. 
+```js
+.typeText(commentBox, 'This is a comment John Doe')
+```
+Run the test and see the result. Did the test pass? You might not have been expecting that, but it's because you are looking at the entire form for the na
