@@ -65,4 +65,28 @@ Run the test and see the result. Did the test pass? You might not have been expe
 
 ![assertion error](https://image.ibb.co/njOTDy/2018_05_10_13_50_55_simple_test_js_testcafe_tutorial_Visual_Studio_Code.png)
 
+## Even more clarity
+So the last example works, but only because name is in the first position of the list. If that changed then the assertion would not look at the correct `<p>`. We should be more explicit in our assertion. 
+
+1. Let's try to find the email address in the example. It's actually quite simple with `.nth` which finds the specified index in a set. In our case we'll need to set the index to 1, because the index is zero-based which means the count begins with 0. Amend the following line. 
+
+```js
+.expect(contactFormSubmit.child('p').nth(1).innerText).contains('johndoe@gmail.com') 
+```
+
+3. Also, change the input of the name field back to `'John Doe'`
+
+```js
+.typeText(nameField, 'John Doe')
+```
+
+2. Now run the test. You should see the test pass. 
+
+3. To make sure we aren't getting a false positive we should change the email to something other than `johndoe@gmail.com`.
+
+```js
+.expect(contactFormSubmit.child('p').nth(1).innerText).contains('janedoe@gmail.com') 
+```
+
+4. Now run the test. Did you get an error? You should have gotten an assertion error. 
 
