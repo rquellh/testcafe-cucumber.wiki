@@ -52,4 +52,17 @@ Now,  change your text in the name field to `'Jane Doe'`.
 Run the test and see the result. Did the test pass? You might not have been expecting that, but it's because you are looking at the entire form for the name `John Doe`. Since you added `John Doe` to the comment the test passes. The following steps will make the assertion more clear. 
 
 1. We are going to target the name field. When looking at the code you'll see under the selector are 7 paragraphs shown by the HTML tag `<p>`. If you expand the first `<p>` you'll see the "Name" line.
+
 ![paragraph expansion](https://image.ibb.co/dQbqbJ/2018_05_10_13_22_35_Sample_Page_Testing_Site_Online_Global_SQA_Testing_Sites.png)
+
+2. In order to get just the first paragraph we need to include `.child` to the selector. `.child` will find all the elements that match the parameter. Amend the following line. 
+
+```js
+.expect(contactFormSubmit.child('p').innerText).contains('something')
+```
+
+3. Run the test again with the "Jane Doe" data. You should see that the test failed, because Jane Doe was not found in the name field. TestCafe made the assertion and it was false so it failed the test.
+
+![assertion error](https://image.ibb.co/njOTDy/2018_05_10_13_50_55_simple_test_js_testcafe_tutorial_Visual_Studio_Code.png)
+
+
