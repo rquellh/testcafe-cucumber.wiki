@@ -30,7 +30,7 @@ test('First test - Form Submission', async function (t) {
 ```
 Since you're familiar with the TestCafe you can parse through the code and figure out what's going on. If you were to give this test to a non-technical stakeholder would they understand what's going on? Probably not. Cucumber tries to bridge the gap between the technical team and the non-technical team, so everyone understands what work is being done. Let's rewrite the test above in a way that would be seen in a `.feature` file.
 
-```
+```js
 Feature: Example Form
 
   //Process driven example
