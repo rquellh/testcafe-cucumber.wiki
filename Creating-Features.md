@@ -7,5 +7,6 @@ Now that the repo is open let's run the cucumber files that are in there as an e
 Lets take out the current tests from the project. 
 1. Expand the `features` folder and remove the `github.feature` and `google.feature` files. 
 2. Expand the `step_definitions` folder and remove the `github.js` and `google.js` files.
-3. Expand the `support` folder and expand the `pages` folder and remove the `github-page.js` file 
+3. Expand the `support` folder and expand the `pages` folder and remove the `github-page.js` file
+4. 
 
