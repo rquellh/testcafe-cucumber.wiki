@@ -1,0 +1,4 @@
+## Scaling your tests 
+When you have a small amount of tests it's easier to manage, but as your test count starts to grow it might start getting unwieldy to manage. Also, there are probably steps and selectors that you are going to use for multiple tests. Now you could manage those with separate functions that encapsulate the step, but I think the cucumber framework makes the integration more transparent. (You are perfectly fine to disagree with this, and if you are looking for a lighter alternative to this repo check out [gherkin-testcafe](https://github.com/sitegeist/gherkin-testcafe).)
+
+## Business Readable
