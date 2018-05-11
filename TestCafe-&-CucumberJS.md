@@ -30,27 +30,4 @@ test('First test - Form Submission', async function (t) {
 ```
 Since you're familiar with the TestCafe you can parse through the code and figure out what's going on. If you were to give this test to a non-technical stakeholder would they understand what's going on? Probably not. Cucumber tries to bridge the gap between the technical team and the non-technical team, so everyone understands what work is being done. Let's rewrite the test above in a way that would be seen in a `.feature` file.
 
-```js
-Feature: Example Form
-
-  //Process driven example
-  Scenario: Form Submission 
-  Given I navigate to the example form page
-  When I fill out the name field with "John Doe"
-  When I fill out the email field with "johndoe@gmail.com"
-  When I fill out the comment box with "This is a comment John Doe"
-  And I select "5-7" from the experience dropdown
-  And I click the "Submit" button
-  Then I see "John Doe" in the name field on the submission form 
-  Then I see "johndoe@gmail.com" in the email field on the submission form 
-  Then I see "This is a comment John Doe" in the message field on the submission form 
-  Then I see the "Message Sent" message
-
-  //Business driven example
-  Scenario: Form Submission
-  Given I navigate to the exmaple form page
-  When I fill out the form
-  And I submit the form
-  Then I see the information I submitted in the submission form
-  And I see the "Message Sent" message
-```
+![feature example](https://image.ibb.co/nd8mJy/2018_05_11_09_53_31_github_feature_testcafe_cucumber_Visual_Studio_Code.png)
