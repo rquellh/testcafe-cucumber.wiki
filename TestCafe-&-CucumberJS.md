@@ -31,3 +31,10 @@ test('First test - Form Submission', async function (t) {
 Since you're familiar with the TestCafe you can parse through the code and figure out what's going on. If you were to give this test to a non-technical stakeholder would they understand what's going on? Probably not. Cucumber tries to bridge the gap between the technical team and the non-technical team, so everyone understands what work is being done. Let's rewrite the test above in a way that would be seen in a `.feature` file.
 
 ![feature example](https://image.ibb.co/nd8mJy/2018_05_11_09_53_31_github_feature_testcafe_cucumber_Visual_Studio_Code.png)
+
+This is something you could hand off to anyone and they would probably have some idea about what's going on the in the tests. 
+
+Also, notice that the first scenario is process-driven meaning very verbose with each step whereas the second scenario is more business driven meaning more direct to the business need. You'll make your own decisions on how to write your tests just showing you two examples.
+
+
+
