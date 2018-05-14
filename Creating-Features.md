@@ -12,3 +12,9 @@ Lets take out the current tests from the project.
 
 ![folder structure](https://image.ibb.co/cPVrOy/2018_05_14_08_53_03_gitignore_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
+## Creating our first feature file
+A `.feature` file contains the test(s) for a feature. The `.feature` file starts simply with the keyword `Feature:` which needs to be added for the following tests to be run. Let's create a `.feature` file below.
+
+1. In the `features` folder root directory add the file `sample_form.feature`
+
+![sample form feature](https://image.ibb.co/kqrety/2018_05_14_10_24_36_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
