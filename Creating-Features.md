@@ -68,7 +68,7 @@ extension in VSCode you'll notice all of the syntax highlighting and completion.
 * You can auto-format the `.feature` file by the hotkey command <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>F</kbd>
 
 * Additional reading on Feature files and Gherkin
- * [Feature Introduction](https://github.com/cucumber/cucumber/wiki/Feature-Introduction)
- * [Given When Then (new)](https://github.com/cucumber/cucumber/wiki/Given-When-Then-(new))
- * [Given When Then](https://github.com/cucumber/cucumber/wiki/Given-When-Then)
- * [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin)
+  * [Feature Introduction](https://github.com/cucumber/cucumber/wiki/Feature-Introduction)
+  * [Given When Then (new)](https://github.com/cucumber/cucumber/wiki/Given-When-Then-(new))
+  * [Given When Then](https://github.com/cucumber/cucumber/wiki/Given-When-Then)
+  * [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin)
