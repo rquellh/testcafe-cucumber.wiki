@@ -55,3 +55,12 @@ Feature: Sample Form
         Then I see "This is a comment John Doe" in the message field on the submission form
         Then I see the "Message Sent" message
 ```
+
+That's it you've successfully created your first scenario. 
+
+## Additional notes
+
+* If you are using the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
+extension in VSCode you'll notice all of the syntax highlighting and completion.
+
+* You can auto format the `.feature` file by the shortcut <kbd>CTRL</kbd>
