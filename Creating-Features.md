@@ -8,5 +8,7 @@ Lets take out the current tests from the project.
 1. Expand the `features` folder and remove the `github.feature` and `google.feature` files. 
 2. Expand the `step_definitions` folder and remove the `github.js` and `google.js` files.
 3. Expand the `support` folder and expand the `pages` folder and remove the `github-page.js` file
-4. 
+4. The folder structure should look like the following
+
+![folder structure](https://image.ibb.co/cPVrOy/2018_05_14_08_53_03_gitignore_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
