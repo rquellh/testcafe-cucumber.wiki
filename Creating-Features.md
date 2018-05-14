@@ -46,14 +46,14 @@ Feature: Sample Form
     Scenario: Form Submission - Required Fields Only
         Given I navigate to the example form page
         When I fill out the name field with "John Doe"
-        When I fill out the email field with "johndoe@gmail.com"
-        When I fill out the comment box with "This is a comment John Doe"
+        And I fill out the email field with "johndoe@gmail.com"
+        And I fill out the comment box with "This is a comment John Doe"
         And I select "5-7" from the expereince dropdown
         And I click the "Submit" button
         Then I see "John Doe" in the name field on the submission form
-        Then I see "johndoe@gmail.com" in the email field on the submission form
-        Then I see "This is a comment John Doe" in the message field on the submission form
-        Then I see the "Message Sent" message
+        And I see "johndoe@gmail.com" in the email field on the submission form
+        And I see "This is a comment John Doe" in the message field on the submission form
+        And I see the "Message Sent" message
 ```
 
 That's it you've successfully created your first scenario. 
