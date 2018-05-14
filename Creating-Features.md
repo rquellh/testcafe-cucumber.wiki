@@ -36,7 +36,7 @@ There is plenty of information online about the Gherkin syntax, so I won't go in
 
 Each test should have at least a `Given`, `When`, and `Then` step. Let's create a `Scenario:` for the sample form page.
 
-```
+```gherkin
 Feature: Sample Form
 
     As a user
