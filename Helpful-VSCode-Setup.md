@@ -74,3 +74,7 @@ Halfway through creating this wiki I changed the standard icon pack that is stan
 1. Navigate to extensions and search for [VSCode Great Icons](https://marketplace.visualstudio.com/items?itemName=emmanuelbeziat.vscode-great-icons)
 2. Click the "Install' button and wait for the icon pack to download
 3. Now bring up the command palette by using the shortcut <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>P</kbd> or <kbd>F1</kbd>
+4. Type "Preferences: File Icon Theme"
+5. Select "VSCode Great Icons" from the list
+
+[icon pack](https://image.ibb.co/hK8JLd/2018_05_14_15_37_58_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
