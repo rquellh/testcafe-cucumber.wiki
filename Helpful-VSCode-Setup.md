@@ -37,4 +37,27 @@ If you aren't using Visual Studio Code (VSCode) you can skip this page.
 ```
 
 ## Setting up Cucumber Language Support
+[Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) by Alexander Krechik is a really helpful extension for help with syntax highlighting, autocompletion, snippets, etc for CucumberJS `.feature` files. While this is not necessary it does help make creating and maintaining `.feature` files easier.
+
+1. If you don't already have a `.vscode` folder in your root directory then create one
+2. 2. Create a file called `settings.json` 
+3. Copy and paste the following code into workspace settings
+```js
+{
+    "cucumberautocomplete.steps": [
+        "features/step_definitions/*.js"
+    ],
+    "cucumberautocomplete.syncfeatures": "features/*.feature",
+    "cucumberautocomplete.strictGherkinCompletion": true
+}
+```
+4. Click on the "Extensions" icon on the left side of the screen
+5. Search for the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) extension by Alexander Krechik
+6. Click the "Install" button
+7. When the installation is complete, click the "Reload" button
+8. When the reload is complete, navigate to a .feature file, and you should notice the file has syntax highlighting (color)
+
+![extension](https://image.ibb.co/gAZEoc/download_extension.gif)
+
+
 
