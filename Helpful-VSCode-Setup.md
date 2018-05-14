@@ -51,6 +51,8 @@ If you aren't using Visual Studio Code (VSCode) you can skip this page.
     "cucumberautocomplete.strictGherkinCompletion": true
 }
 ```
+![cucumber syntax](https://image.ibb.co/hq78mJ/2018_05_14_09_48_35_settings_json_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+
 4. Click on the "Extensions" icon on the left side of the screen
 5. Search for the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) extension by Alexander Krechik
 6. Click the "Install" button
