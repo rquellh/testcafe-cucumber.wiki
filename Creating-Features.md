@@ -29,9 +29,29 @@ You can add any information under the `Feature:` until you type the keyword `Sce
 
 There is plenty of information online about the Gherkin syntax, so I won't go into much detail.
 
-* `Given` - put the system in a known state
-* `When` - specify an action performed
-* `Then` - observe outcomes or expected results
-* `And` and `But` - creates multiple `Given`, `When`, and `Then` steps
+* `Given` put the system in a known state
+* `When` specify an action performed
+* `Then` observe outcomes or expected results
+* `And` and `But` creates multiple `Given`, `When`, and `Then` steps
 
 Each test should have at least a `Given`, `When`, and `Then` step. Let's create a `Scenario:` for the sample form page.
+
+```js
+Feature: Sample Form
+
+    As a user
+    I want to fill out the form
+    So that the company recieves my information
+
+    Scenario: Form Submission - Required Fields Only
+        Given I navigate to the example form page
+        When I fill out the name field with "John Doe"
+        When I fill out the email field with "johndoe@gmail.com"
+        When I fill out the comment box with "This is a comment John Doe"
+        And I select "5-7" from the expereince dropdown
+        And I click the "Submit" button
+        Then I see "John Doe" in the name field on the submission form
+        Then I see "johndoe@gmail.com" in the email field on the submission form
+        Then I see "This is a comment John Doe" in the message field on the submission form
+        Then I see the "Message Sent" message
+```
