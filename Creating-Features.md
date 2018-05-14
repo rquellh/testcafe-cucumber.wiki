@@ -63,8 +63,12 @@ That's it you've successfully created your first scenario.
 * If you are using the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
 extension in VSCode you'll notice all of the syntax highlighting and completion.
 
-![cucumber syntax highlighting](https://image.ibb.co/gnXaiy/2018_05_14_11_24_21_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+![cucumber syntax highlighting](https://image.ibb.co/hxOwqd/2018_05_14_15_03_28_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
 * You can auto-format the `.feature` file by the hotkey command <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>F</kbd>
 
-* 
+* Additional reading on Feature files and Gherkin
+ * [Feature Introduction](https://github.com/cucumber/cucumber/wiki/Feature-Introduction)
+ * [Given When Then (new)](https://github.com/cucumber/cucumber/wiki/Given-When-Then-(new))
+ * [Given When Then](https://github.com/cucumber/cucumber/wiki/Given-When-Then)
+ * [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin)
