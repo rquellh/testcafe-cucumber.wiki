@@ -18,3 +18,8 @@ A `.feature` file contains the test(s) for a feature. The `.feature` file starts
 1. In the `features` folder root directory add the file `sample_form.feature`
 
 ![sample form feature](https://image.ibb.co/kqrety/2018_05_14_10_24_36_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+
+2. Add the `Feature:` line to the top of the form and describe the feature
+3. Add a description under `Feature:` so feature is further defined
+
+![initial feature](https://image.ibb.co/cRsoLd/2018_05_14_10_35_12_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
