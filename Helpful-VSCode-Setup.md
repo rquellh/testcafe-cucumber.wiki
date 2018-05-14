@@ -1,6 +1,7 @@
 If you aren't using Visual Studio Code (VSCode) you can skip this page.
 
 ## Debug Setup
+### Initial Setup
 1. If you don't already have a `.vscode` folder in your root directory then create one
 2. Create a file called `launch.json` 
 3. Copy and paste the following code into the file
@@ -35,6 +36,12 @@ If you aren't using Visual Studio Code (VSCode) you can skip this page.
     "debug": "node --inspect=1337 --debug-brk --nolazy node_modules/cucumber/bin/cucumber-js --tags @debug --format json:./reports/report.json",
 }
 ```
+### How to Debug
+1. Tag the Scenarios you want to debug with the `@debug` tag
+2. Add breakpoints to the part of the code you want to stop on
+3. Navigate to Debug `Ctrl + Shift + d` and click "Start Debugging"
+
+![start debugging](https://image.ibb.co/jdyTLd/2018_05_14_09_58_35_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
 ## Setting up Cucumber Language Support
 [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) by Alexander Krechik is a really helpful extension for help with syntax highlighting, autocompletion, snippets, etc for CucumberJS `.feature` files. While this is not necessary it does help make creating and maintaining `.feature` files easier.
