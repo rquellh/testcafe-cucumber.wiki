@@ -23,3 +23,6 @@ A `.feature` file contains the test(s) for a feature. The `.feature` file starts
 3. Add a description under `Feature:` so feature is further defined
 
 ![initial feature](https://image.ibb.co/cRsoLd/2018_05_14_10_35_12_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+
+## Adding a Scenario (test)
+You can add any information under the `Feature:` until you type the keyword `Scenario:`. A scenario quite simply is a test with a list of steps written under it. Each step could start with a `*`, but in order for the steps to be more comprehensible and business friendly use the predetermined Gherkin steps `Given, When, Then, But, And`  
