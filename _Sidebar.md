@@ -5,5 +5,5 @@
   * [Actions](https://github.com/rquellh/testcafe-cucumber/wiki/Actions)
   * [Assertions](https://github.com/rquellh/testcafe-cucumber/wiki/Assertions)
 * [TestCafe & CucumberJS](https://github.com/rquellh/testcafe-cucumber/wiki/TestCafe-&-CucumberJS)
-  * [Creating Features](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-Features)
   * [Helpful VSCode Setup](https://github.com/rquellh/testcafe-cucumber/wiki/Helpful-VSCode-Setup)
+  * [Creating Features](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-Features)
