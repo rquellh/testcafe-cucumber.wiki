@@ -57,7 +57,7 @@ If you aren't using Visual Studio Code (VSCode) you can skip this page.
 5. Search for the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) extension by Alexander Krechik
 6. Click the "Install" button
 7. When the installation is complete, click the "Reload" button
-8. When the reload is complete, navigate to a .feature file, and you should notice the file has syntax highlighting (color)
+8. When the reload is complete, navigate to a `.feature` file, and you should notice the file has syntax highlighting. (If you don't have a `.feature` file you check it when you create one)
 
 ![extension](https://image.ibb.co/gAZEoc/download_extension.gif)
 
