@@ -25,4 +25,13 @@ A `.feature` file contains the test(s) for a feature. The `.feature` file starts
 ![initial feature](https://image.ibb.co/cRsoLd/2018_05_14_10_35_12_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
 ## Adding a Scenario (test)
-You can add any information under the `Feature:` until you type the keyword `Scenario:`. A scenario quite simply is a test with a list of steps written under it. Each step could start with a `*`, but in order for the steps to be more comprehensible and business friendly use the predetermined Gherkin steps `Given, When, Then, But, And`  
+You can add any information under the `Feature:` until you type the keyword `Scenario:`. A scenario quite simply is a test with a list of steps written under it. Each step could start with a `*`, but in order for the steps to be more comprehensible and business friendly use the predetermined [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) steps `Given`, When`, Then`, But`, and `And`. 
+
+There is plenty of information online about the Gherkin syntax, so I won't go into much detail.
+
+* `Given` - put the system in a known state
+* `When` - specify an action performed
+* `Then` - observe outcomes or expected results
+* `And` and `But` - creates multiple `Given`, `When`, and `Then` steps
+
+Each test should have at least a `Given`, `When`, and `Then` step. Let's create a `Scenario:` for the sample form page.
