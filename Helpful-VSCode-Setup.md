@@ -68,5 +68,9 @@ If you aren't using Visual Studio Code (VSCode) you can skip this page.
 
 ![extension](https://image.ibb.co/gAZEoc/download_extension.gif)
 
+## Change the icon pack
+Halfway through creating this wiki I changed the standard icon pack that is standard with VSCode. There are plenty of icon packs to choose from in the extensions search, but I decided on [VSCode Great Icons](https://marketplace.visualstudio.com/items?itemName=emmanuelbeziat.vscode-great-icons). What I really enjoy about this icon pack is the `.feature` file icon. 
 
-
+1. Navigate to extensions and search for [VSCode Great Icons](https://marketplace.visualstudio.com/items?itemName=emmanuelbeziat.vscode-great-icons)
+2. Click the "Install' button and wait for the icon pack to download
+3. Now bring up the command palette by using the shortcut <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>P</kbd> or <kbd>F1</kbd>
