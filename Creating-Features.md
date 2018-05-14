@@ -63,4 +63,4 @@ That's it you've successfully created your first scenario.
 * If you are using the [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
 extension in VSCode you'll notice all of the syntax highlighting and completion.
 
-* You can auto format the `.feature` file by the shortcut <kbd>CTRL</kbd>
+* You can auto-format the `.feature` file by the shortcut <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>F</kbd>
