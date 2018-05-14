@@ -77,4 +77,4 @@ Halfway through creating this wiki I changed the standard icon pack that is stan
 4. Type "Preferences: File Icon Theme"
 5. Select "VSCode Great Icons" from the list
 
-[icon pack](https://image.ibb.co/hK8JLd/2018_05_14_15_37_58_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+![icon pack](https://image.ibb.co/hK8JLd/2018_05_14_15_37_58_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
