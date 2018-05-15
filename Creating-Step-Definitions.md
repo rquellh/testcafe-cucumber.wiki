@@ -66,3 +66,6 @@ Then('I see the {string} message', function (string) {
 });
 ```
 5. Make sure you save `sample_form_steps.js` and let's run Cucumber again. You should see that the first step has been found, but it's "pending" meaning the code to run the step is not there. 
+
+## Passing parameters to the step
+
