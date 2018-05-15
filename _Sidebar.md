@@ -8,3 +8,4 @@
   * [Helpful VSCode Setup](https://github.com/rquellh/testcafe-cucumber/wiki/Helpful-VSCode-Setup)
   * [Creating Features](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-Features)
   * [Creating Step Definitions](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-Step-Definitions)
+  * [Adding TestCafe Functionality to Cucumber steps](https://github.com/rquellh/testcafe-cucumber/wiki/Adding-TestCafe-Functionality-to-Cucumber-steps)
