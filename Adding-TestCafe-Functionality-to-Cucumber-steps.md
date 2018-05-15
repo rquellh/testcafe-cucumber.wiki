@@ -57,7 +57,7 @@ When('I fill out the name field with {string}', async function (string) {
 });
 ```
 
-5. Change the hard coded name to use the parameter being passed from the `.feature` file. I also changed the parameter to a variable name that is more descriptive about what the variable is. 
+5. Change the hard coded name to use the parameter being passed from the `.feature` file. I also changed the parameter to a name that is more descriptive about what the parameter is. 
 
 ```js
 When('I fill out the name field with {string}', async function (name) {
@@ -66,3 +66,8 @@ When('I fill out the name field with {string}', async function (name) {
     await testController.typeText(nameField, name)
 });
 ```
+
+6. Now run Cucumber again in the command line. You should see the first two steps passing, and then a `Pending` response on the third step. 
+
+![running first steps](https://image.ibb.co/jurEdy/running_first_steps.gif)
+
