@@ -42,3 +42,27 @@ const { Selector } = require('testcafe');
 
 3. Add the `.navigateto` step to the first step shown below.
 ```js
+Given('I navigate to the example form page', async function () {
+    await testController.navigateTo('http://www.globalsqa.com/samplepagetest/')
+});
+```
+
+4. Add the selector and the action to the second step.
+
+```js
+When('I fill out the name field with {string}', async function (string) {
+    const nameField = Selector('#g2599-name');
+
+    await testController.typeText(nameField, 'John Doe');
+});
+```
+
+5. Change the hard coded name to use the parameter being passed from the `.feature` file.
+
+```js
+When('I fill out the name field with {string}', async function (name) {
+    const nameField = Selector('#g2599-name');
+
+    await testController.typeText(nameField, name)
+});
+```
