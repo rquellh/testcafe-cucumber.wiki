@@ -8,6 +8,7 @@ const {Given, When, Then} = require('cucumber');
 ```
 3. Now let's run cucumber and try to run our newly created `.feature` file. On the terminal run the command `.\node_modules\.bin\cucumber-js.cmd` if you are using Windows and `node_modules/cucumber/bin/cucumber-js` if you are using Mac or Linux.
 
+![creating steps](https://image.ibb.co/f2bhFd/creating_steps.gif)
 
 4. What you should see is cucumber couldn't find the step definitions for the files we just created. You should also see cucumber created suggested code snippets to aid us creating the steps. Copy and paste the suggestions to the `sample_form_steps.js` file. The solution is shown below.
 
