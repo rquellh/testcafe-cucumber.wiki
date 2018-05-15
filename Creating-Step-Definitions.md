@@ -82,3 +82,7 @@ You can see that the step is not quite the same as what we typed in the `sample_
 ```gherkin
 When I fill out the name field with "John Doe"
 ```
+
+What is going on? Did Cucumber make a mistake when creating the step definition for this step?
+
+Actually, Cucumber is creating a parameter that can be using in the step definition. It knew that I wanted a to create a parameter, because I added quotation marks `"` around the name `"John Doe"`. 
