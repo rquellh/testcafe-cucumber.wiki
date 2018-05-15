@@ -40,7 +40,7 @@ When('I select {string} from the expereince dropdown', function (string) {
     return 'pending';
 });
 
-When('I click the {string} button', function (string) {
+When('I click the submit button', function () {
     // Write code here that turns the phrase above into concrete actions
     return 'pending';
 });
