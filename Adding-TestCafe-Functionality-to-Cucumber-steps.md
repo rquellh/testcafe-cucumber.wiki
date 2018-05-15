@@ -36,5 +36,6 @@ These TestCafe steps are what's going to drive the Cucumber step definitions. Le
 ```js
 const { Selector } = require('testcafe');
 ```
-2. We don't need to create a TestCafe `fixture` or `test` as it's already handled in the Cucumber hooks. We can simply just add the TestCafe steps that correspond with the Cucumber step definitions. 
-3. Add the `.navigateto` step to the 
+2. We don't need to create a TestCafe `fixture` or `test` as it's already handled in the Cucumber hooks. We can simply just add the TestCafe steps that correspond with the Cucumber step definitions. **Important: instead of using `t` as the test controller, the new test controller will be `testController`. **
+3. Add the `.navigateto` step to the first step shown below.
+```js
