@@ -86,3 +86,15 @@ When I fill out the name field with "John Doe"
 What is going on? Did Cucumber make a mistake when creating the step definition for this step?
 
 Actually, Cucumber is creating a parameter that can be using in the step definition. It knew that I wanted a to create a parameter, because I added quotation marks `""` around the name `"John Doe"`. 
+
+You can see the parameter that Cucumber created in the parenthesis `()` after the word `function`. In this case the parameter is called `string`. If I were to define the step above using the following code...
+
+```js
+When('I fill out the name field with {string}', function (string) {
+    return console.log(string);
+});
+```
+
+then the console would output `John Doe`. If this is a bit unclear to you it might become more clear in the upcoming exercises. 
+
+[More information about Cucumber expressions](https://docs.cucumber.io/cucumber/cucumber-expressions/#parameter-types)
