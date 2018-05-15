@@ -1,2 +1,40 @@
 ## Adding TestCafe Functionality
-So now we've setup the Cucumber steps; Let's make the steps do something. If you recall from our previous exercises 
+So now we've setup the Cucumber steps; Let's make the steps do something. If you recall from our previous exercises, we created the TestCafe code to automate our test. Here's the code...
+
+```js
+const { Selector } = require('testcafe');
+
+fixture`First Test`
+
+test('First test - Form Submission', async function (t) {
+    const nameField = Selector('#g2599-name');
+    const emailField = Selector('[name="g2599-email"]');
+    const submitButton = Selector('input.pushbutton-wide');
+    const experienceSelect = Selector('#g2599-experienceinyears');
+    const experienceOption = experienceSelect.find('option');
+    const commentBox = Selector('#contact-form-comment-g2599-comment');
+    const contactFormSubmit = Selector('.contact-form-submission')
+    const sentConfirmation = Selector('#contact-form-2599').child('h3')
+
+    await t
+        .navigateTo('http://www.globalsqa.com/samplepagetest/')
+        .typeText(nameField, 'John Doe')
+        .typeText(emailField, 'johndoe@gmail.com')
+        .typeText(commentBox, 'This is a comment John Doe')
+        .click(experienceSelect)
+        .click(experienceOption.withText('5-7'))
+        .click(submitButton)
+        .expect(contactFormSubmit.child('p').innerText).contains('John Doe')
+        .expect(contactFormSubmit.child('p').nth(1).innerText).contains('johndoe@gmail.com')
+        .expect(sentConfirmation.innerText).contains('Message Sent')
+});
+```
+These TestCafe steps are what's going to drive the Cucumber step definitions. Let's setup the `sample_form_steps.js` file together. 
+
+1. Add the Selector module to the file by adding the following line to the top of the file.
+
+```js
+const { Selector } = require('testcafe');
+```
+2. We don't need to create a TestCafe `fixture` or `test` as it's already handled in the Cucumber hooks. We can simply just add the TestCafe steps that correspond with the Cucumber step definitions. 
+3. Add the `.navigateto` step to the 
