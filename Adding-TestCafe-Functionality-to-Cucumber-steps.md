@@ -57,7 +57,7 @@ When('I fill out the name field with {string}', async function (string) {
 });
 ```
 
-5. Change the hard coded name to use the parameter being passed from the `.feature` file.
+5. Change the hard coded name to use the parameter being passed from the `.feature` file. I also changed the parameter to a variable name that is more descriptive about what the variable is. 
 
 ```js
 When('I fill out the name field with {string}', async function (name) {
