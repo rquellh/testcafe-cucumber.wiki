@@ -71,3 +71,8 @@ When('I fill out the name field with {string}', async function (name) {
 
 ![running first steps](https://image.ibb.co/jurEdy/running_first_steps.gif)
 
+7. I'm going to let you try the remaining steps on your own. Remember to add the selector to the corresponding step and substitute the hard coded values to use the parameter. 
+
+The solution is provided below.
+
+```js
