@@ -49,11 +49,13 @@ Given('I navigate to the example form page', async function () {
 });
 ```
 
-4. Add the selector and the action to the second step.
+4. Add the selector and the action to the second step. 
+
+**It's important to add** `.with({ boundTestRun: testController })` **to the end of the selector in order to let the client function access the** `testController`. This is very necessary for assertions, so I've decide to use it for every `Selector`. 
 
 ```js
 When('I fill out the name field with {string}', async function (string) {
-    const nameField = Selector('#g2599-name');
+    const nameField = Selector('#g2599-name').with({ boundTestRun: testController });
 
     await testController.typeText(nameField, 'John Doe');
 });
@@ -63,7 +65,7 @@ When('I fill out the name field with {string}', async function (string) {
 
 ```js
 When('I fill out the name field with {string}', async function (name) {
-    const nameField = Selector('#g2599-name');
+    const nameField = Selector('#g2599-name').with({ boundTestRun: testController });
 
     await testController.typeText(nameField, name)
 });
@@ -86,26 +88,26 @@ Given('I navigate to the example form page', async function () {
 });
 
 When('I fill out the name field with {string}', async function (name) {
-    const nameField = Selector('#g2599-name');
+    const nameField = Selector('#g2599-name').with({ boundTestRun: testController });
 
     await testController.typeText(nameField, name)
 });
 
 When('I fill out the email field with {string}', async function (email) {
-    const emailField = Selector('[name="g2599-email"]');
+    const emailField = Selector('[name="g2599-email"]').with({ boundTestRun: testController });
 
     await testController.typeText(emailField, email)
 });
 
 When('I fill out the comment box with {string}', async function (comment) {
-    const commentBox = Selector('#contact-form-comment-g2599-comment');
+    const commentBox = Selector('#contact-form-comment-g2599-comment').with({ boundTestRun: testController });
 
     await testController.typeText(commentBox, comment)
 });
 
 When('I select {string} from the expereince dropdown', async function (experience) {
-    const experienceSelect = Selector('#g2599-experienceinyears');
-    const experienceOption = experienceSelect.find('option');
+    const experienceSelect = Selector('#g2599-experienceinyears').with({ boundTestRun: testController });
+    const experienceOption = experienceSelect.find('option').with({ boundTestRun: testController });
 
     await testController
         .click(experienceSelect)
@@ -113,37 +115,37 @@ When('I select {string} from the expereince dropdown', async function (experienc
 });
 
 When('I click the submit button', async function () {
-    const submitButton = Selector('input.pushbutton-wide');    
+    const submitButton = Selector('input.pushbutton-wide').with({ boundTestRun: testController });    
 
     await testController.click(submitButton)
 });
 
 Then('I see {string} in the name field on the submission form', async function (name) {
-    const contactFormSubmit = Selector('.contact-form-submission')
+    const contactFormSubmit = Selector('.contact-form-submission').with({ boundTestRun: testController })
 
     await testController.expect(contactFormSubmit.child('p').innerText).contains(name)
 });
 
 Then('I see {string} in the email field on the submission form', async function (email) {
-    const contactFormSubmit = Selector('.contact-form-submission')
+    const contactFormSubmit = Selector('.contact-form-submission').with({ boundTestRun: testController })
     
     await testController.expect(contactFormSubmit.child('p').nth(1).innerText).contains(email)
 });
 
 Then('I see {string} in the expereince field on the submission form', async function (experience) {
-    const contactFormSubmit = Selector('.contact-form-submission')
+    const contactFormSubmit = Selector('.contact-form-submission').with({ boundTestRun: testController })
 
     await testController.expect(contactFormSubmit.child('p').nth(3).innerText).contains(experience)
 });
 
 Then('I see {string} in the message field on the submission form', async function (message) {
-    const contactFormSubmit = Selector('.contact-form-submission')
+    const contactFormSubmit = Selector('.contact-form-submission').with({ boundTestRun: testController })
 
     await testController.expect(contactFormSubmit.child('p').nth(6).innerText).contains(message)
 });
 
 Then('I see the {string} message', async function (confirmation) {
-    const sentConfirmation = Selector('#contact-form-2599').child('h3')
+    const sentConfirmation = Selector('#contact-form-2599').child('h3').with({ boundTestRun: testController })
 
     await testController.expect(sentConfirmation.innerText).contains(confirmation)
 });
