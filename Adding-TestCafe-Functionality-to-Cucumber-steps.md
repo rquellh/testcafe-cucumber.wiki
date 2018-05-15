@@ -1,5 +1,5 @@
 ## Adding TestCafe Functionality
-So now we've setup the Cucumber steps; Let's make the steps do something. If you recall from our previous exercises, we created the TestCafe code to automate our test. Here's the code...
+So now we've setup the Cucumber steps; Let's make the steps do something. If you recall from our previous exercises, we created the TestCafe code to automate our test. I added assertions to the experience and the comment field from the previous exercise. Here's the code...
 
 ```js
 const { Selector } = require('testcafe');
@@ -26,6 +26,8 @@ test('First test - Form Submission', async function (t) {
         .click(submitButton)
         .expect(contactFormSubmit.child('p').innerText).contains('John Doe')
         .expect(contactFormSubmit.child('p').nth(1).innerText).contains('johndoe@gmail.com')
+        .expect(contactFormSubmit.child('p').nth(3).innerText).contains('5-7')
+        .expect(contactFormSubmit.child('p').nth(6).innerText).contains('This is a comment John Doe')
         .expect(sentConfirmation.innerText).contains('Message Sent')
 });
 ```
@@ -76,3 +78,4 @@ When('I fill out the name field with {string}', async function (name) {
 The solution is provided below.
 
 ```js
+
