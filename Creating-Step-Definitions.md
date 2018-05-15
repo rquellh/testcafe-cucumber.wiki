@@ -55,6 +55,11 @@ Then('I see {string} in the email field on the submission form', function (strin
     return 'pending';
 });
 
+Then('I see {string} in the expereince field on the submission form', function (string) {
+    // Write code here that turns the phrase above into concrete actions
+    return 'pending';
+});
+
 Then('I see {string} in the message field on the submission form', function (string) {
     // Write code here that turns the phrase above into concrete actions
     return 'pending';
