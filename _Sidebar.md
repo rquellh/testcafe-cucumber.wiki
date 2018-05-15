@@ -7,4 +7,4 @@
 * [TestCafe & CucumberJS](https://github.com/rquellh/testcafe-cucumber/wiki/TestCafe-&-CucumberJS)
   * [Helpful VSCode Setup](https://github.com/rquellh/testcafe-cucumber/wiki/Helpful-VSCode-Setup)
   * [Creating Features](https://github.com/rquellh/testcafe-cucumber/wiki/Creating-Features)
-  * [Step Definitions](https://github.com/rquellh/testcafe-cucumber/wiki/Step-Definitions)
+  * [Creating Step Definitions](https://github.com/rquellh/testcafe-cucumber/wiki/Step-Definitions)
