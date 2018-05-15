@@ -49,7 +49,7 @@ Feature: Sample Form
         And I fill out the email field with "johndoe@gmail.com"
         And I fill out the comment box with "This is a comment John Doe"
         And I select "5-7" from the expereince dropdown
-        And I click the "Submit" button
+        And I click the submit button
         Then I see "John Doe" in the name field on the submission form
         And I see "johndoe@gmail.com" in the email field on the submission form
         And I see "This is a comment John Doe" in the message field on the submission form
