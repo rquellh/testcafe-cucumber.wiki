@@ -11,3 +11,4 @@ npm run test
 ```
 
 ## Changing browsers
+I've added the ability to change browsers in this repo as well. You could 
