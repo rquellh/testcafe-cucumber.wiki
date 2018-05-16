@@ -48,3 +48,6 @@ npm run test-firefox-report
 npm run test-opera-report
 npm run test-safari-report
 ```
+
+## More Command Line commands
+https://github.com/cucumber/cucumber-js/blob/master/docs/cli.md
