@@ -77,11 +77,9 @@ Examples:
 
 7. Now let's run just the scenario outline by using the following command in the command line. 
 
-Windows
-`.\node_modules\.bin\cucumber-js.cmd --tags "@active"`
+**Windows** `.\node_modules\.bin\cucumber-js.cmd --tags "@active"`
 
-Mac\Linux
-`node_modules/cucumber/bin/cucumber-js --tags "@active"`
+**Mac\Linux** `node_modules/cucumber/bin/cucumber-js --tags "@active"`
 
 What did you see? You should see tests being run for the Jane and John scenarios. A new line in the `Examples` table creates a new test with the data in the table.
 
