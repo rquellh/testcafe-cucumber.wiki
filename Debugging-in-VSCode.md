@@ -37,4 +37,7 @@ My editor of choice is VSCode for being lighter than a traditional IDE but a lit
 You probably already have this script in the `package.json` file but let's make sure
 
 1. Open the `package.json` file in the root directory
-2. Under `"scripts"` make sure you have the following code under 
+2. Under `"scripts"` make sure you have the following code for `"debug"`
+```json
+"debug": "node --inspect=1337 --debug-brk --nolazy node_modules/cucumber/bin/cucumber-js --tags @debug --format json:./reports/report.json"
+```
