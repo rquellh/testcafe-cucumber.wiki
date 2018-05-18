@@ -43,3 +43,17 @@ You probably already have this script in the `package.json` file but let's make 
   "debug": "node --inspect=1337 --debug-brk --nolazy node_modules/cucumber/bin/cucumber-js --tags @debug --format json:./reports/report.json"
 }
 ```
+
+## Using debugging
+You should be all set. Let's try out debugging.
+1. For the script I created I tag the scenario that I'm debugging, so all of my tests don't run just the test that I want to debug runs.
+
+2. Select debug in the left pane
+
+[debug vscode](https://image.ibb.co/hDY6Fo/2018_05_18_15_40_47_package_json_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+
+3. You should see the "Debug" in the configuration dropdown
+
+4. Now set a breakpoint at the point in the code that is you are trying to learn more about 
+
+5. Click the green arrow next to the configuration dropdown
