@@ -56,6 +56,12 @@ You should be all set. Let's try out debugging.
 
 3. You should see the "Debug" in the configuration dropdown
 
+![debug dropdown](https://image.ibb.co/j4Q6gT/2018_05_18_15_59_46_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+
 4. Now set a breakpoint at the point in the code that is you are trying to learn more about 
 
+![breakpoint](C:\Users\rquellhorst\Desktop\screenshots\2018-05-18 16_00_57-sample_form_steps.js - testcafe-cucumber-wiki - Visual Studio Code.png)
+
 5. Click the green arrow next to the configuration dropdown
+
+![click runner](https://image.ibb.co/gb8sMT/2018_05_18_16_02_11_sample_form_steps_js_testcafe_cucumber_wiki_Visual_Studio_Code.png)
