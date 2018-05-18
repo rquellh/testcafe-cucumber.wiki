@@ -37,6 +37,31 @@ const formConfirmationPage = require('../support/pages/form_confirmation_page.js
 ````
 
 2. Replace the selector in the step with the selector in the page object page
+```js
+Then('I see {string} in the name field on the submission form', async function (name) {
+    await testController.expect(formConfirmationPage.confirmationTable.submissionRow().innerText).contains(name)
+});
 
+Then('I see {string} in the email field on the submission form', async function (email) {
+    await testController.expect(formConfirmationPage.confirmationTable.submissionRow().nth(1).innerText).contains(email)
+});
 
-https://martinfowler.com/bliki/PageObject.html
+Then('I see {string} in the expereince field on the submission form', async function (experience) {
+    await testController.expect(formConfirmationPage.confirmationTable.submissionRow().nth(3).innerText).contains(experience)
+});
+
+Then('I see {string} in the message field on the submission form', async function (message) {
+    await testController.expect(formConfirmationPage.confirmationTable.submissionRow().nth(6).innerText).contains(message)
+});
+```
+
+Now if the selector changes you only need to change the one selector in the confirmation page. 
+
+Try converting all of the rest of the selectors to the page object model. 
+
+## Page Object is also for regularly used functions
+Page object is not only used for Selectors but it also can be used for functions that are regularly used. Say I have a lot of step definitions that are differing variations of filling out the form. Let's say in these instances we really don't care what's going into the form, just that the form is filled out. We could create a quick page object to accomplish this task.
+
+## Additional Reading
+
+[https://martinfowler.com/bliki/PageObject.html](https://martinfowler.com/bliki/PageObject.html)
