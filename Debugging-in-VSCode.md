@@ -47,6 +47,7 @@ You probably already have this script in the `package.json` file but let's make 
 ## Using debugging
 You should be all set. Let's try out debugging.
 1. For the script I created I tag the scenario that I'm debugging, so all of my tests don't run just the test that I want to debug runs.
+
 ![add debug tag](https://image.ibb.co/kqhivo/2018_05_18_15_57_21_sample_form_feature_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
 2. Select debug in the left pane
