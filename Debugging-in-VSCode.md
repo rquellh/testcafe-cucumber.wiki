@@ -50,7 +50,7 @@ You should be all set. Let's try out debugging.
 
 2. Select debug in the left pane
 
-[debug vscode](https://image.ibb.co/hDY6Fo/2018_05_18_15_40_47_package_json_testcafe_cucumber_wiki_Visual_Studio_Code.png)
+![debug vscode](https://image.ibb.co/hDY6Fo/2018_05_18_15_40_47_package_json_testcafe_cucumber_wiki_Visual_Studio_Code.png)
 
 3. You should see the "Debug" in the configuration dropdown
 
