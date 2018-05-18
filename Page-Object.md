@@ -65,3 +65,4 @@ Page object is not only used for Selectors but it also can be used for functions
 ## Additional Reading
 
 [https://martinfowler.com/bliki/PageObject.html](https://martinfowler.com/bliki/PageObject.html)
+[https://github.com/SeleniumHQ/selenium/wiki/PageObjects](https://github.com/SeleniumHQ/selenium/wiki/PageObjects)
