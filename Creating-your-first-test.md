@@ -50,7 +50,7 @@ test('First test - Visit Website', async function(t){
 
 ```js
 test('First test - Visit Website', async function(t){
-    await t.navigateTo(http://www.globalsqa.com/samplepagetest/)
+    await t.navigateTo('http://www.globalsqa.com/samplepagetest/')
 });
 ```
 
@@ -77,5 +77,3 @@ Note: You can change the browser that TestCafe uses; [click here](http://devexpr
 ![first-test-run](https://image.ibb.co/bDTNjS/first_test_run.gif)
 
 http://www.globalsqa.com/angularJs-protractor/Multiform/#/form/profile
-
-http://www.globalsqa.com/samplepagetest/
